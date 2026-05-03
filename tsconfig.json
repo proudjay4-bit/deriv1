@@ -1,0 +1,32 @@
+{
+    "compilerOptions": {
+        "target": "ES2020",
+        "useDefineForClassFields": true,
+        "lib": ["ES2020", "DOM", "DOM.Iterable"],
+        "module": "ESNext",
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": false,
+        "moduleResolution": "bundler",
+        "allowImportingTsExtensions": true,
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        "jsx": "react-jsx",
+        "strict": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noFallthroughCasesInSwitch": true,
+        "allowJs": true,
+        "baseUrl": "./src",
+        "paths": {
+            "@/*": ["./*"],
+            "@deriv/bot-builder": ["../packages/bot-builder/src/index.ts"],
+            "@deriv/bot-builder/skeleton": ["../packages/bot-builder/src/skeleton/index.js"],
+            "@deriv/bot-builder/skeleton/*": ["../packages/bot-builder/src/skeleton/*"],
+            "@deriv/bot-builder/ui": ["../packages/bot-builder/src/ui/index.ts"],
+            "@deriv/bot-builder/ui/*": ["../packages/bot-builder/src/ui/*"]
+        },
+        "types": ["jest", "@testing-library/jest-dom"]
+    },
+    "include": ["src"]
+}
